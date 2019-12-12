@@ -1,1 +1,1 @@
-.
+Analiza zmian linii brzegowej oraz poziomu zalesienia lądu na podstawie danych satelitarnych.
